@@ -1,0 +1,31 @@
+id,age,salary,experience_years,satisfaction_score,city,department,education,product_code,customer_id,email_domain,target
+1,35,72000,10,4.2,New York,Engineering,Masters,PRD-001,CUST-00123,gmail.com,1
+2,28,48000,3,3.8,Chicago,Marketing,Bachelors,PRD-002,CUST-00456,yahoo.com,0
+3,45,95000,20,4.7,New York,Engineering,PhD,PRD-003,CUST-00789,outlook.com,1
+4,,52000,5,3.5,Houston,Sales,Bachelors,PRD-004,CUST-01012,gmail.com,0
+5,32,61000,,4.0,Phoenix,Engineering,Masters,PRD-005,CUST-01345,company.com,1
+6,41,88000,15,4.5,Chicago,Marketing,Masters,PRD-001,CUST-01678,protonmail.com,1
+7,29,,4,3.2,Dallas,Sales,Bachelors,PRD-006,CUST-01901,gmail.com,0
+8,38,76000,12,,New York,Engineering,PhD,PRD-002,CUST-02234,yahoo.com,1
+9,26,42000,2,3.0,Phoenix,Support,High School,PRD-007,CUST-02567,hotmail.com,0
+10,51,110000,25,4.9,Houston,Engineering,PhD,PRD-003,CUST-02890,company.com,1
+11,33,58000,7,3.6,Dallas,Marketing,Bachelors,PRD-008,CUST-03123,outlook.com,0
+12,44,91000,18,4.4,,Engineering,Masters,PRD-001,CUST-03456,gmail.com,1
+13,27,45000,3,3.1,Phoenix,Support,Bachelors,PRD-009,CUST-03789,yahoo.com,0
+14,39,79000,14,4.3,New York,Sales,Masters,PRD-004,CUST-04012,protonmail.com,1
+15,30,53000,6,,Chicago,Marketing,Bachelors,PRD-010,CUST-04345,gmail.com,0
+16,48,102000,22,4.8,Houston,Engineering,PhD,PRD-002,CUST-04678,company.com,1
+17,25,40000,,2.9,Dallas,Support,High School,PRD-011,CUST-04901,hotmail.com,0
+18,36,69000,11,4.1,Phoenix,,Masters,PRD-005,CUST-05234,gmail.com,1
+19,42,86000,16,4.6,New York,Engineering,PhD,PRD-003,CUST-05567,outlook.com,1
+20,31,55000,5,3.4,Chicago,Sales,,PRD-012,CUST-05890,yahoo.com,0
+21,47,98000,21,4.7,Houston,Engineering,Masters,PRD-001,CUST-06123,protonmail.com,1
+22,24,38000,1,2.8,,Support,High School,PRD-013,CUST-06456,gmail.com,0
+23,37,73000,13,4.2,Dallas,Marketing,Bachelors,PRD-006,CUST-06789,company.com,1
+24,43,89000,17,4.5,Phoenix,Engineering,PhD,PRD-002,CUST-07012,outlook.com,1
+25,34,62000,8,3.9,New York,Sales,Masters,PRD-014,CUST-07345,gmail.com,0
+26,29,47000,4,3.3,Chicago,Support,Bachelors,PRD-007,CUST-07678,yahoo.com,0
+27,50,108000,24,4.8,Houston,,PhD,PRD-003,CUST-07901,hotmail.com,1
+28,40,82000,15,4.4,Dallas,Engineering,Masters,PRD-008,CUST-08234,gmail.com,1
+29,23,36000,1,2.7,Phoenix,Support,High School,,CUST-08567,protonmail.com,0
+30,46,96000,20,4.6,New York,Engineering,PhD,PRD-001,CUST-08890,company.com,1

@@ -1,0 +1,24 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases (Do NOT commit user data!)
+users.db
+*.sqlite3
+
+# Streamlit/App generated outputs
+pipeline.pkl
+transformed_data.csv
+generated_dataset.csv
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
